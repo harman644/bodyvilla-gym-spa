@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-serif: "EB Garamond", "Cormorant Garamond", Georgia, serif;
+  --color-obsidian: #0A0B0F;
+  --color-charcoal: #12141B;
+  --color-navy-deep: #0E131D;
+  --color-bronze: #D48C46;
+  --color-bronze-light: #E7B980;
+  --color-ivory: #F5F2EC;
+  --color-stone: #A8A298;
+}
+
+@layer base {
+  html {
+    font-family: "EB Garamond", "Cormorant Garamond", Georgia, serif;
+    background-color: #0A0B0F;
+    color: #F5F2EC;
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1, h2, h3, h4, h5, h6, nav, button {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-body {
+  font-family: "EB Garamond", "Cormorant Garamond", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-up {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
